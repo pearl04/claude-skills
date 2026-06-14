@@ -79,6 +79,22 @@ Most "AI memory" systems try to solve context with embeddings or vector stores. 
 
 The best docs are the ones you don't have to write.
 
+## More commands
+
+The repo has grown beyond the session-documentation trio. These commands are general-purpose, stack-agnostic, and contain no personal configuration:
+
+| Command            | What it does                                                                          |
+|--------------------|--------------------------------------------------------------------------------------|
+| `/evaluate-skill`  | Audits a Claude Code skill/command against a 10-point best-practices rubric           |
+| `/security-review` | Validates external links, repos, and packages for supply-chain risk before you act   |
+| `/qa`              | Detects your stack, writes targeted tests for changed files, runs them, reports back  |
+| `/add-feature`     | Quick-captures a feature into `BACKLOG.md` with Impact × Ease scoring                 |
+| `/review-backlog`  | Triage session for your project's `BACKLOG.md`                                        |
+| `/create-doc`      | Generates comprehensive project documentation (`PROJECT_DOC.md`)                      |
+| `/gap-analysis`    | Analyses any content (URL / file / image) and surfaces gaps across your projects      |
+
+Drop any of them into `~/.claude/commands/` (still supported) or `~/.claude/skills/` and start a new session.
+
 ## License
 
 MIT. Use it, fork it, remix it.
